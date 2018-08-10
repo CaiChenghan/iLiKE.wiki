@@ -8,4 +8,4 @@
 - [设置 RSS](https://github.com/CaiChenghan/iLiKE/wiki/%E8%AE%BE%E7%BD%AERSS)
 
 ## 更新日志
-[Change Log](https://github.com/ahonn/hexo-theme-even/wiki/Change-Log)
+[Change Log](https://github.com/CaiChenghan/iLiKE/wiki/Change-Log)
