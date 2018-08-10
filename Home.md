@@ -7,7 +7,7 @@ $ git clone https://github.com/CaiChenghan/iLiKE.git themes/iLiKE
 
 ## 使用
 
-修改博客根目录下的配置文件 (`_config.yml`) ，启用 iLiKE 主题。修改 `theme` 字段为 `iLiKE`；
+修改博客根目录下的配置文件(`_config.yml`)，启用 iLiKE 主题。修改 `theme` 字段为 `iLiKE`；
 ```
 # Extensions
 ## Plugins: http://hexo.io/plugins/
