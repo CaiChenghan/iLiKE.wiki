@@ -1,6 +1,6 @@
 ## 安装
 
-将主题下载到`/themes`目录下：
+将主题下载到 `/themes` 目录下：
 ```
 $ git clone https://github.com/CaiChenghan/iLiKE.git themes/iLiKE
 ```
