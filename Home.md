@@ -1,1 +1,1 @@
-Welcome to the iLiKE wiki!
+安装与使用
