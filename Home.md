@@ -20,3 +20,5 @@ theme: iLiKE
 在博客根目录下运行 `hexo s` 启动本地 Hexo 服务。
 
 访问 [http://localhost:4000](http://localhost:4000) 预览主题。
+
+**如果主题显示异常，请 `clean` 后再运行**
